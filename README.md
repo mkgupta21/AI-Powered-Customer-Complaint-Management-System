@@ -1,5 +1,7 @@
 # AI-Powered Customer Complaint Management System
 
+![Project Demo](demo.webp)
+
 This is the assignment submission for the **AIVOA.AI AI Product Engineer (Fresher)** role.
 
 ## Features Implemented
